@@ -170,6 +170,13 @@ HEALTH = [
     "insuffisance rénale",
     "polyarthrite rhumatoïde",
 ]
+TREATMENTS = [
+    "séances de kinésithérapie",
+    "séances d'orthophonie",
+    "cure thermale",
+    "soins dentaires",
+]
+SYMPTOMS = ["douleurs abdominales", "vertiges", "troubles du sommeil", "maux de tête"]
 MONTHS = [
     "janvier",
     "février",
@@ -335,6 +342,8 @@ def _common(f: _Faker) -> dict[str, Value]:
         "order": (f.order(), None),
         "amount": (f.amount(), None),
         "company": (f.r.choice(COMPANIES), None),
+        "treatment": (f.r.choice(TREATMENTS), EntityType.HEALTH),
+        "symptom": (f.r.choice(SYMPTOMS), EntityType.HEALTH),
         "hotline": ("09 69 32 15 15", None),  # a company switchboard, not a person: see README
     }
 
@@ -347,7 +356,7 @@ TEMPLATES: list[tuple[str, str]] = [
 
 Bonjour,
 
-{p1_title} {p1} (matricule interne RH-4471) nous a transmis un arrêt de travail du {date} au {date2} pour {health1}. Merci de mettre à jour son dossier et de prévenir son manager, {p2}.
+{p1_title} {p1} nous a transmis un arrêt de travail du {date} au {date2} pour {health1}. Merci de mettre à jour son dossier et de prévenir son manager, {p2}.
 
 N° de sécurité sociale : {nir1}
 Cordialement,
@@ -362,7 +371,7 @@ Né(e) le {dob1}
 NIR : {nir1}
 Adresse : {addr1}
 
-Motif : séances de kinésithérapie suite à {health1}. Montant engagé : {amount}.
+Motif : {treatment} suite à {health1}. Montant engagé : {amount}.
 Remboursement à effectuer sur l'IBAN {iban}.""",
     ),
     (
@@ -390,7 +399,7 @@ Patient(e) : {p1_title} {p1}, né(e) le {dob1}
 Médecin traitant : Dr {p2_last}
 
 Antécédents : {health1}. Pas d'allergie connue.
-Le patient signale depuis trois semaines des douleurs ; hypothèse principale : {health2}.
+Le patient signale depuis trois semaines des {symptom} ; hypothèse principale : {health2}.
 Prochain rendez-vous le {date2} au cabinet. Contact : {tel1}.""",
     ),
     (
@@ -429,7 +438,7 @@ Bien à vous,
         "meeting",
         """Compte rendu — réunion d'équipe du {date}
 Présents : {p1}, {p2}, {p3}
-Excusé : {p4_first} (rendez-vous médical)
+Excusé : {p4_first} (congés)
 
 1. Le projet {company} est livré. {p2_first} présente les chiffres : {amount} facturés.
 2. {p3_first} reprend le suivi de la commande {order}.

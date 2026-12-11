@@ -1,0 +1,555 @@
+[
+  {
+    "config": "rules",
+    "docs": 150,
+    "errors": 0,
+    "per_type": [
+      {
+        "type": "EMAIL",
+        "support": 66,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "PHONE",
+        "support": 84,
+        "precision": 0.7567567567567568,
+        "recall": 1.0,
+        "f1": 0.8615384615384616
+      },
+      {
+        "type": "NIR",
+        "support": 33,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "IBAN",
+        "support": 40,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "CARD",
+        "support": 10,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "PERSON",
+        "support": 354,
+        "precision": 1.0,
+        "recall": 0.1016949152542373,
+        "f1": 0.18461538461538463
+      },
+      {
+        "type": "ADDRESS",
+        "support": 77,
+        "precision": 1.0,
+        "recall": 0.8051948051948052,
+        "f1": 0.8920863309352518
+      },
+      {
+        "type": "BIRTH_DATE",
+        "support": 46,
+        "precision": 1.0,
+        "recall": 0.717391304347826,
+        "f1": 0.8354430379746834
+      },
+      {
+        "type": "HEALTH",
+        "support": 68,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    ],
+    "micro_precision": 0.9309462915601023,
+    "micro_recall": 0.46786632390745503,
+    "micro_f1": 0.6227544910179642,
+    "exact_f1": 0.6005132591958939,
+    "masked_entities": 0.45115681233933164,
+    "leak_free_docs": 0.05333333333333334,
+    "cost_per_1k_docs_usd": 0.0,
+    "latency_p50_s": 9.815000521484762e-05,
+    "latency_p95_s": 0.00017050000315066427
+  },
+  {
+    "config": "claude-haiku-5-5",
+    "docs": 150,
+    "errors": 0,
+    "per_type": [
+      {
+        "type": "EMAIL",
+        "support": 66,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "PHONE",
+        "support": 84,
+        "precision": 1.0,
+        "recall": 0.9880952380952381,
+        "f1": 0.9940119760479043
+      },
+      {
+        "type": "NIR",
+        "support": 33,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "IBAN",
+        "support": 40,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "CARD",
+        "support": 10,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "PERSON",
+        "support": 354,
+        "precision": 0.9855907780979827,
+        "recall": 0.9830508474576272,
+        "f1": 0.9843191742755062
+      },
+      {
+        "type": "ADDRESS",
+        "support": 77,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "BIRTH_DATE",
+        "support": 46,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "HEALTH",
+        "support": 68,
+        "precision": 1.0,
+        "recall": 0.7941176470588235,
+        "f1": 0.8852459016393442
+      }
+    ],
+    "micro_precision": 0.9933862433862434,
+    "micro_recall": 0.9730077120822622,
+    "micro_f1": 0.983091382276905,
+    "exact_f1": 0.9621903520208605,
+    "masked_entities": 0.9652956298200515,
+    "leak_free_docs": 0.8533333333333334,
+    "cost_per_1k_docs_usd": 0.20077466666666666,
+    "latency_p50_s": 0.932046599991736,
+    "latency_p95_s": 1.4322105000028387
+  },
+  {
+    "config": "claude-sonnet-5-5",
+    "docs": 150,
+    "errors": 0,
+    "per_type": [
+      {
+        "type": "EMAIL",
+        "support": 66,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "PHONE",
+        "support": 84,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "NIR",
+        "support": 33,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "IBAN",
+        "support": 40,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "CARD",
+        "support": 10,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "PERSON",
+        "support": 354,
+        "precision": 0.9886363636363636,
+        "recall": 1.0,
+        "f1": 0.9942857142857142
+      },
+      {
+        "type": "ADDRESS",
+        "support": 77,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "BIRTH_DATE",
+        "support": 46,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "HEALTH",
+        "support": 68,
+        "precision": 1.0,
+        "recall": 0.8970588235294118,
+        "f1": 0.9457364341085273
+      }
+    ],
+    "micro_precision": 0.9947984395318595,
+    "micro_recall": 0.9910025706940874,
+    "micro_f1": 0.9928968772015767,
+    "exact_f1": 0.9760827407886231,
+    "masked_entities": 0.9858611825192802,
+    "leak_free_docs": 0.9266666666666666,
+    "cost_per_1k_docs_usd": 4.038693333333334,
+    "latency_p50_s": 1.1984686999931,
+    "latency_p95_s": 1.8100953999964986
+  },
+  {
+    "config": "claude-opus-5-5",
+    "docs": 150,
+    "errors": 0,
+    "per_type": [
+      {
+        "type": "EMAIL",
+        "support": 66,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "PHONE",
+        "support": 84,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "NIR",
+        "support": 33,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "IBAN",
+        "support": 40,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "CARD",
+        "support": 10,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "PERSON",
+        "support": 354,
+        "precision": 0.9886363636363636,
+        "recall": 1.0,
+        "f1": 0.9942857142857142
+      },
+      {
+        "type": "ADDRESS",
+        "support": 77,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "BIRTH_DATE",
+        "support": 46,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "HEALTH",
+        "support": 68,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    ],
+    "micro_precision": 0.9948453608247423,
+    "micro_recall": 1.0,
+    "micro_f1": 0.9974160206718347,
+    "exact_f1": 0.9858429858429858,
+    "masked_entities": 1.0,
+    "leak_free_docs": 1.0,
+    "cost_per_1k_docs_usd": 8.097253333333333,
+    "latency_p50_s": 1.5493865500029642,
+    "latency_p95_s": 2.2511442999966675
+  },
+  {
+    "config": "hybrid-haiku-5-5",
+    "docs": 150,
+    "errors": 0,
+    "per_type": [
+      {
+        "type": "EMAIL",
+        "support": 66,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "PHONE",
+        "support": 84,
+        "precision": 0.7567567567567568,
+        "recall": 1.0,
+        "f1": 0.8615384615384616
+      },
+      {
+        "type": "NIR",
+        "support": 33,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "IBAN",
+        "support": 40,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "CARD",
+        "support": 10,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "PERSON",
+        "support": 354,
+        "precision": 0.9855072463768116,
+        "recall": 0.9774011299435028,
+        "f1": 0.9814374504651066
+      },
+      {
+        "type": "ADDRESS",
+        "support": 77,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "BIRTH_DATE",
+        "support": 46,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "HEALTH",
+        "support": 68,
+        "precision": 1.0,
+        "recall": 0.7941176470588235,
+        "f1": 0.8852459016393442
+      }
+    ],
+    "micro_precision": 0.959079283887468,
+    "micro_recall": 0.9717223650385605,
+    "micro_f1": 0.9653594303868589,
+    "exact_f1": 0.9448717948717948,
+    "masked_entities": 0.9627249357326478,
+    "leak_free_docs": 0.8333333333333334,
+    "cost_per_1k_docs_usd": 0.16877533333333333,
+    "latency_p50_s": 0.8979399500021827,
+    "latency_p95_s": 1.5773762000026181
+  },
+  {
+    "config": "hybrid-sonnet-5-5",
+    "docs": 150,
+    "errors": 0,
+    "per_type": [
+      {
+        "type": "EMAIL",
+        "support": 66,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "PHONE",
+        "support": 84,
+        "precision": 0.7567567567567568,
+        "recall": 1.0,
+        "f1": 0.8615384615384616
+      },
+      {
+        "type": "NIR",
+        "support": 33,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "IBAN",
+        "support": 40,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "CARD",
+        "support": 10,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "PERSON",
+        "support": 354,
+        "precision": 0.9886363636363636,
+        "recall": 1.0,
+        "f1": 0.9942857142857142
+      },
+      {
+        "type": "ADDRESS",
+        "support": 77,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "BIRTH_DATE",
+        "support": 46,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "HEALTH",
+        "support": 68,
+        "precision": 1.0,
+        "recall": 0.9117647058823529,
+        "f1": 0.9538461538461539
+      }
+    ],
+    "micro_precision": 0.9611041405269761,
+    "micro_recall": 0.9922879177377892,
+    "micro_f1": 0.9764471216084118,
+    "exact_f1": 0.9600000000000001,
+    "masked_entities": 0.987146529562982,
+    "leak_free_docs": 0.9333333333333333,
+    "cost_per_1k_docs_usd": 3.386373333333333,
+    "latency_p50_s": 1.0715108000003966,
+    "latency_p95_s": 1.5084495000046445
+  },
+  {
+    "config": "hybrid-opus-5-5",
+    "docs": 150,
+    "errors": 0,
+    "per_type": [
+      {
+        "type": "EMAIL",
+        "support": 66,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "PHONE",
+        "support": 84,
+        "precision": 0.7567567567567568,
+        "recall": 1.0,
+        "f1": 0.8615384615384616
+      },
+      {
+        "type": "NIR",
+        "support": 33,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "IBAN",
+        "support": 40,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "CARD",
+        "support": 10,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "PERSON",
+        "support": 354,
+        "precision": 0.9886363636363636,
+        "recall": 1.0,
+        "f1": 0.9942857142857142
+      },
+      {
+        "type": "ADDRESS",
+        "support": 77,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "BIRTH_DATE",
+        "support": 46,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "type": "HEALTH",
+        "support": 68,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    ],
+    "micro_precision": 0.9613947696139477,
+    "micro_recall": 1.0,
+    "micro_f1": 0.9803174603174604,
+    "exact_f1": 0.9690069576217585,
+    "masked_entities": 1.0,
+    "leak_free_docs": 1.0,
+    "cost_per_1k_docs_usd": 6.790080000000001,
+    "latency_p50_s": 1.2645045000026585,
+    "latency_p95_s": 1.9387850999919465
+  }
+]
