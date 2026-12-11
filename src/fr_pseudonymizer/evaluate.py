@@ -56,7 +56,10 @@ def run(
             return Record(doc_id=doc.id, error=f"{type(exc).__name__}: {exc}")
 
     out.parent.mkdir(parents=True, exist_ok=True)
-    with out.open("a", encoding="utf-8", newline="\n") as fh, ThreadPoolExecutor(max_workers=workers) as pool:
+    with (
+        out.open("a", encoding="utf-8", newline="\n") as fh,
+        ThreadPoolExecutor(max_workers=workers) as pool,
+    ):
         for record in pool.map(one, todo):
             fh.write(record.model_dump_json() + "\n")
             fh.flush()
